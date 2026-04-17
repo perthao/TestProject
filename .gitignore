@@ -1,0 +1,5 @@
+/data
+*.ckpt
+*.pth
+*.tar.gz
+.idea/
